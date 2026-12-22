@@ -16,8 +16,6 @@
 
 👉 **[View Live Website](https://your-deployed-url.com)**
 
-> Replace the above URL with your deployed application link.
-
 ---
 
 ## 📖 About the Project
