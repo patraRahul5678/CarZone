@@ -39,7 +39,7 @@ api.interceptors.response.use((response) => {
     } else if (data.images && Array.isArray(data.images)) {
       data.images = data.images.map((img: any) => ({
         ...img,
-        url: img.url && !img.url.startsWith('http') ? `${BASE_URL}${img.url}` : img.url
+        url: img.url && !img.url.startsWith('http') ? `${BACKEND_URL}${img.url}` : img.url
       }))
     }
   }
