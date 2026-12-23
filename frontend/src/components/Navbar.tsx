@@ -82,11 +82,11 @@ export default function Navbar() {
 
     return (
         <nav className="sticky top-0 w-full z-50 bg-white dark:bg-black border-b border-gray-100 dark:border-gray-900 transition-colors duration-200">
-            <div className="px-4 sm:px-6 md:px-8 lg:px-16">
+            <div className="px-4 sm:px-6 md:px-8 lg:px-16 py-1">
                 <div className="flex justify-between items-center">
 
                     <Link to="/">
-                        <img className='w-18 h-18 md:w-30 md:h-29' src="/logo.png" alt="CarZone" />
+                        <img className='w-12 h-12 md:w-16 md:h-16 object-contain' src="/logo.png" alt="CarZone" />
                     </Link>
 
                     {/* Desktop Menu (lg and up) */}

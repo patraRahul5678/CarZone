@@ -1,6 +1,5 @@
 const express = require('express');
 const cors = require('cors');
-const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 const connectDB = require('./config/database');
 require('dotenv').config();
@@ -21,7 +20,7 @@ const uploadRoutes = require('./routes/upload');
 // Connect to database
 connectDB();
 
-// CORS - Allow same origin since frontend and backend are served from same URL
+// CORS
 app.use(cors({
   origin: (origin, callback) => callback(null, origin || true),
   credentials: true,
