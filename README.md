@@ -13,7 +13,7 @@
 [![Backend on Render](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=white)](https://your-deployed-url.com)
 [![Frontend on Vercel](https://img.shields.io/badge/Frontend-Vercel-000000?logo=vercel&logoColor=white)](https://your-deployed-url.com)
 
-**[Live Demo →](https://your-deployed-url.com)**
+**[Live Demo →](https://carzone-frontend-coral.vercel.app/)**
 
 </div>
 
