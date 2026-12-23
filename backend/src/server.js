@@ -23,7 +23,7 @@ connectDB();
 
 // CORS - Allow same origin since frontend and backend are served from same URL
 app.use(cors({
-  origin: true, // Allow same origin
+  origin: (origin, callback) => callback(null, origin || true),
   credentials: true,
 }));
 
@@ -57,21 +57,12 @@ app.use('/api/contact', contactRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api', uploadRoutes);
 
-// Serve frontend static files
-app.use(express.static(path.join(__dirname, '../../frontend/dist')));
-
-// Handle React routing - serve index.html for all non-API routes
-app.get('*', (req, res) => {
-  // Skip API routes
-  if (req.path.startsWith('/api/') || req.path.startsWith('/uploads/')) {
-    return res.status(404).json({ message: 'API endpoint not found' });
-  }
-  res.sendFile(path.join(__dirname, '../../frontend/dist/index.html'));
+app.get("/", (req, res) => {
+  res.json({ status: "ok", message: "CarZone API is running" });
 });
 
 // Start server
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`🚗 CarZone server running on port ${PORT}`);
-  console.log(`🌍 Environment: ${process.env.NODE_ENV}`);
 });
