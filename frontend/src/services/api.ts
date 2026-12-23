@@ -1,7 +1,6 @@
 import axios from 'axios'
 
 const BACKEND_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001'
-const BASE_URL = import.meta.env.MODE === 'development' ? BACKEND_URL : ''
 
 // Create axios instance
 const api = axios.create({
@@ -33,7 +32,7 @@ api.interceptors.response.use((response) => {
         if (item.images && Array.isArray(item.images)) {
           item.images = item.images.map((img: any) => ({
             ...img,
-            url: img.url && !img.url.startsWith('http') ? `${BASE_URL}${img.url}` : img.url
+            url: img.url && !img.url.startsWith('http') ? `${BACKEND_URL}${img.url}` : img.url
           }))
         }
       })
