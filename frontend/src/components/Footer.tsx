@@ -6,9 +6,8 @@ export default function Footer() {
             <div className="max-w-7xl mx-auto">
                 <div className="grid md:grid-cols-3 gap-8 mb-8">
                     <div>
-                        <Link to="/" className="flex items-center space-x-2 mb-4">
-                            
-                            <h3 className="text-lg font-bold text-black dark:text-white">CarZone</h3>
+                        <Link to="/" className="flex items-center mb-4">
+                            <img className="w-18 h-18" src="/logo.png" alt="CarZone" />
                         </Link>
                         <p className="text-black dark:text-gray-400 text-sm">
                             Your trusted car rental partner in Bhubaneswar and Cuttack. Simple, reliable, and affordable.

@@ -1,11 +1,11 @@
 import axios from 'axios'
 
-const API_BASE_URL = 'http://localhost:5001/api'
-const BASE_URL = import.meta.env.MODE === "development" ? 'http://localhost:5000' : ''
+const BACKEND_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001'
+const BASE_URL = import.meta.env.MODE === 'development' ? BACKEND_URL : ''
 
 // Create axios instance
 const api = axios.create({
-  baseURL: import.meta.env.MODE === "development" ? API_BASE_URL : "/api",
+  baseURL: `${BACKEND_URL}/api`,
   headers: {
     'Content-Type': 'application/json'
   }

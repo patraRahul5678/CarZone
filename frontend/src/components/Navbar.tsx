@@ -86,7 +86,7 @@ export default function Navbar() {
                 <div className="flex justify-between items-center">
 
                     <Link to="/">
-                        <img className='w-18 h-18 md:w-30 md:h-29' src="../gg.png" alt="CarZone" />
+                        <img className='w-18 h-18 md:w-30 md:h-29' src="/logo.png" alt="CarZone" />
                     </Link>
 
                     {/* Desktop Menu (lg and up) */}

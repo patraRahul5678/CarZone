@@ -32,11 +32,8 @@ export default function Navigation() {
         <nav className="fixed top-0 w-full z-50 bg-white dark:bg-black border-b border-gray-100 dark:border-gray-900 transition-colors duration-200">
             <div className="px-4 sm:px-6 md:px-8 lg:px-16 py-3 md:py-4">
                 <div className="flex justify-between items-center">
-                    <div className="flex items-center space-x-2 md:space-x-3">
-                        <div className="w-7 h-7 md:w-8 md:h-8 bg-black dark:bg-white rounded flex items-center justify-center">
-                            <span className="text-white dark:text-black font-bold text-base md:text-lg">C</span>
-                        </div>
-                        <h1 className="text-lg sm:text-xl md:text-2xl font-bold text-black dark:text-white">CarZone</h1>
+                    <div className="flex items-center">
+                        <img className="w-18 h-18 md:w-30 md:h-29" src="/logo.png" alt="CarZone" />
                     </div>
                     
                     {/* Desktop Menu */}
